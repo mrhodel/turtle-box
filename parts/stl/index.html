@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The turtle box: the parts</title><style>
+:root { --wood: #c8a27a; --dark: #2e2a26; --ink: #2b2623; --soft: #6d635b; --paper: #f7f2ea; --card: #fffdf9;
+        --line: #e0d5c5; --green: #3f6b3a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+       font: 17px/1.55 Georgia, "DejaVu Serif", "Times New Roman", serif; }
+main { max-width: 920px; margin: 0 auto; padding: 40px 22px 60px; }
+h1 { font-size: 44px; line-height: 1.1; margin: 0 0 6px; letter-spacing: -0.5px; }
+h2 { font-size: 24px; margin: 44px 0 10px; padding-top: 16px; border-top: 2px solid var(--wood); }
+p { margin: 10px 0; }
+.sub { color: var(--soft); font-size: 19px; margin: 0 0 22px; }
+.note { background: var(--card); border-left: 4px solid var(--green); padding: 16px 20px; margin: 22px 0;
+        font-size: 21px; font-style: italic; }
+.note p { margin: 0; }
+.note .from { font-style: normal; font-size: 17px; color: var(--soft); margin-top: 8px; text-align: right; }
+.shots { display: flex; gap: 12px; align-items: flex-start; margin: 22px 0 6px; }
+.shots a { display: block; min-width: 0; }
+.shots img { width: 100%; height: auto; display: block; border-radius: 6px; }
+@media (max-width: 560px) { .shots { display: block; } .shots a { margin-bottom: 12px; } }
+figure { margin: 22px 0; }
+figure img { max-width: 100%; height: auto; display: block; border-radius: 6px; background: #fff; }
+figcaption, .cap { color: var(--soft); font-size: 15px; margin-top: 6px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; margin: 18px 0;
+         padding: 0; list-style: none; }
+.facts li { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; }
+.facts b { display: block; font-size: 26px; line-height: 1.2; }
+.facts span { color: var(--soft); font-size: 15px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 16px 0; }
+.cards a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 6px;
+           padding: 16px 18px; color: inherit; text-decoration: none; }
+.cards a:hover, .cards a:focus { border-color: var(--wood); box-shadow: 0 2px 10px rgba(80, 60, 30, 0.12); }
+.cards b { display: block; font-size: 20px; color: var(--green); margin-bottom: 4px; }
+.cards span { color: var(--soft); font-size: 15.5px; }
+.who { border-collapse: collapse; width: 100%; }
+.who th, .who td { text-align: left; vertical-align: top; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); }
+.who th { white-space: nowrap; width: 1%; padding-right: 22px; }
+footer { color: var(--soft); font-size: 14.5px; margin-top: 46px; }
+code { font: 0.9em "DejaVu Sans Mono", Consolas, monospace; background: #efe7da; padding: 1px 4px; border-radius: 3px; }
+table { border-collapse: collapse; }
+.log th, .log td { border: 1px solid var(--line); padding: 4px 8px; text-align: left; vertical-align: top; }
+.log h1 { font-size: 34px; } .log h2 { font-size: 21px; }
+.files td { border-bottom: 1px solid var(--line); padding: 6px 22px 6px 0; }
+.log { overflow-wrap: anywhere; } .log table { display: block; overflow-x: auto; }
+</style></head><body><main class="log">
+<p><a href="../../index.html">&larr; the start page</a> &middot; <a href="../">parts/</a></p>
+<h1>The parts: stl</h1>
+<p>The shapes as STL files (<code>stl/</code>), and the projects sliced for a Bambu H3C printer (<code>print/</code>), which Bambu Studio opens. The build sheet's part 2 says which project is which colour and how each was printed.</p>
+<table class="files">
+<tr><td><a href="arm_front.stl">arm_front.stl</a></td><td>324 kB</td></tr>
+<tr><td><a href="arm_front_L.stl">arm_front_L.stl</a></td><td>324 kB</td></tr>
+<tr><td><a href="arm_rear.stl">arm_rear.stl</a></td><td>432 kB</td></tr>
+<tr><td><a href="arm_rear_L.stl">arm_rear_L.stl</a></td><td>432 kB</td></tr>
+<tr><td><a href="body.stl">body.stl</a></td><td>1.2 MB</td></tr>
+<tr><td><a href="body_trial.stl">body_trial.stl</a></td><td>513 kB</td></tr>
+<tr><td><a href="cap.stl">cap.stl</a></td><td>27 kB</td></tr>
+<tr><td><a href="crank.stl">crank.stl</a></td><td>73 kB</td></tr>
+<tr><td><a href="crank_L.stl">crank_L.stl</a></td><td>73 kB</td></tr>
+<tr><td><a href="crank_wheel.stl">crank_wheel.stl</a></td><td>208 kB</td></tr>
+<tr><td><a href="crank_wheel_L.stl">crank_wheel_L.stl</a></td><td>208 kB</td></tr>
+<tr><td><a href="eye_strip.stl">eye_strip.stl</a></td><td>39 kB</td></tr>
+<tr><td><a href="floor.stl">floor.stl</a></td><td>185 kB</td></tr>
+<tr><td><a href="flower_1.stl">flower_1.stl</a></td><td>213 kB</td></tr>
+<tr><td><a href="flower_2.stl">flower_2.stl</a></td><td>212 kB</td></tr>
+<tr><td><a href="flower_3.stl">flower_3.stl</a></td><td>211 kB</td></tr>
+<tr><td><a href="gauge.stl">gauge.stl</a></td><td>238 kB</td></tr>
+<tr><td><a href="gauge_flower.stl">gauge_flower.stl</a></td><td>32 kB</td></tr>
+<tr><td><a href="gear_pin.stl">gear_pin.stl</a></td><td>47 kB</td></tr>
+<tr><td><a href="hinge_nut.stl">hinge_nut.stl</a></td><td>13 kB</td></tr>
+<tr><td><a href="hinge_stud.stl">hinge_stud.stl</a></td><td>64 kB</td></tr>
+<tr><td><a href="idler_1.stl">idler_1.stl</a></td><td>71 kB</td></tr>
+<tr><td><a href="idler_2.stl">idler_2.stl</a></td><td>176 kB</td></tr>
+<tr><td><a href="idler_3.stl">idler_3.stl</a></td><td>65 kB</td></tr>
+<tr><td><a href="lid.stl">lid.stl</a></td><td>337 kB</td></tr>
+<tr><td><a href="lid_trial.stl">lid_trial.stl</a></td><td>53 kB</td></tr>
+<tr><td><a href="link.stl">link.stl</a></td><td>150 kB</td></tr>
+<tr><td><a href="mirror_frame.stl">mirror_frame.stl</a></td><td>104 kB</td></tr>
+<tr><td><a href="pivot_pin.stl">pivot_pin.stl</a></td><td>67 kB</td></tr>
+<tr><td><a href="quadrant.stl">quadrant.stl</a></td><td>81 kB</td></tr>
+<tr><td><a href="quadrant_L.stl">quadrant_L.stl</a></td><td>81 kB</td></tr>
+<tr><td><a href="rod.stl">rod.stl</a></td><td>39 kB</td></tr>
+<tr><td><a href="shaft.stl">shaft.stl</a></td><td>57 kB</td></tr>
+<tr><td><a href="sleeve.stl">sleeve.stl</a></td><td>54 kB</td></tr>
+<tr><td><a href="spacer.stl">spacer.stl</a></td><td>27 kB</td></tr>
+<tr><td><a href="turntable.stl">turntable.stl</a></td><td>67 kB</td></tr>
+</table>
+</main></body></html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The turtle box: how it was made</title><style>
+:root { --wood: #c8a27a; --dark: #2e2a26; --ink: #2b2623; --soft: #6d635b; --paper: #f7f2ea; --card: #fffdf9;
+        --line: #e0d5c5; --green: #3f6b3a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+       font: 17px/1.55 Georgia, "DejaVu Serif", "Times New Roman", serif; }
+main { max-width: 920px; margin: 0 auto; padding: 40px 22px 60px; }
+h1 { font-size: 44px; line-height: 1.1; margin: 0 0 6px; letter-spacing: -0.5px; }
+h2 { font-size: 24px; margin: 44px 0 10px; padding-top: 16px; border-top: 2px solid var(--wood); }
+p { margin: 10px 0; }
+.sub { color: var(--soft); font-size: 19px; margin: 0 0 22px; }
+.note { background: var(--card); border-left: 4px solid var(--green); padding: 16px 20px; margin: 22px 0;
+        font-size: 21px; font-style: italic; }
+.note p { margin: 0; }
+.note .from { font-style: normal; font-size: 17px; color: var(--soft); margin-top: 8px; text-align: right; }
+.shots { display: flex; gap: 12px; align-items: flex-start; margin: 22px 0 6px; }
+.shots a { display: block; min-width: 0; }
+.shots img { width: 100%; height: auto; display: block; border-radius: 6px; }
+@media (max-width: 560px) { .shots { display: block; } .shots a { margin-bottom: 12px; } }
+figure { margin: 22px 0; }
+figure img { max-width: 100%; height: auto; display: block; border-radius: 6px; background: #fff; }
+figcaption, .cap { color: var(--soft); font-size: 15px; margin-top: 6px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; margin: 18px 0;
+         padding: 0; list-style: none; }
+.facts li { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; }
+.facts b { display: block; font-size: 26px; line-height: 1.2; }
+.facts span { color: var(--soft); font-size: 15px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 16px 0; }
+.cards a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 6px;
+           padding: 16px 18px; color: inherit; text-decoration: none; }
+.cards a:hover, .cards a:focus { border-color: var(--wood); box-shadow: 0 2px 10px rgba(80, 60, 30, 0.12); }
+.cards b { display: block; font-size: 20px; color: var(--green); margin-bottom: 4px; }
+.cards span { color: var(--soft); font-size: 15.5px; }
+.who { border-collapse: collapse; width: 100%; }
+.who th, .who td { text-align: left; vertical-align: top; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); }
+.who th { white-space: nowrap; width: 1%; padding-right: 22px; }
+footer { color: var(--soft); font-size: 14.5px; margin-top: 46px; }
+code { font: 0.9em "DejaVu Sans Mono", Consolas, monospace; background: #efe7da; padding: 1px 4px; border-radius: 3px; }
+table { border-collapse: collapse; }
+.log th, .log td { border: 1px solid var(--line); padding: 4px 8px; text-align: left; vertical-align: top; }
+.log h1 { font-size: 34px; } .log h2 { font-size: 21px; }
+.files td { border-bottom: 1px solid var(--line); padding: 6px 22px 6px 0; }
+.log { overflow-wrap: anywhere; } .log table { display: block; overflow-x: auto; }
+</style></head><body><main class="">
+<h1>The turtle box</h1>
+<p class="sub">How it was made &middot; Christmas 2026</p>
+<div class="note"><p>We hope you enjoy this little guy as much as we did designing it.</p><p class="from">Mike, Kim, and SantaClaud</p></div>
+<div class="shots">
+<a href="photos/full/1_open.jpg" style="flex: 0.565"><img src="photos/1_open.jpg" width="1129" height="2000" alt="The box open: the turtle up on its turntable, its back in the lid&#x27;s mirror"></a>
+<a href="photos/full/2_shut.jpg" style="flex: 1.027"><img src="photos/2_shut.jpg" width="2000" height="1948" alt="The box shut, the gears on its side and the flower on its lid"></a>
+</div>
+<p class="cap">The box as built, 24 December 2026. Click a picture for the whole photo.</p>
+<p>This page goes with the box, as the thumb drive in it did. It holds everything behind it: the three ideas it started from, the sums and the
+drawings, the sheet it was built from with what went wrong on the way, and the files to print another one.</p>
+
+<ul class="facts">
+<li><b>124 &times; 150 &times; 112</b><span>millimetres</span></li>
+<li><b>87 mm</b><span>the floor rises as the lid opens</span></li>
+<li><b>5 a side</b><span>toothed parts: 26, 18, 26, 16, 24 teeth</span></li>
+<li><b>62</b><span>printed pieces</span></li>
+<li><b>27</b><span>screws, no glue</span></li>
+<li><b>11 hours</b><span>of printing, 422 g of PLA</span></li>
+</ul>
+
+<h2>How it works</h2>
+<p>On each side a toothed quadrant on the lid turns three gears and a crank wheel. The wheel's pin drives a short rod
+to a crank, whose shaft goes through the wall to an arm inside. Two arms a side carry the floor, so it stays level
+as it rises, and the turtle arrives at the rim as the lid comes to rest at 96 degrees. Just before
+that the rod passes the wheel's centre, and from there the floor's own weight holds the lid open: there is no catch.
+The mirror in the lid shows the turtle's back.</p>
+<figure><img src="ideas/views/box.png" alt="The box as drawn, shut and open, with its gears on the side">
+<figcaption>The box as it was drawn, shut and open.</figcaption></figure>
+<figure><img src="ideas/views/section_gears.png" alt="Side view of the box at three lid angles, the gears and the lift drawn over a section through the middle">
+<figcaption>From the side: shut, half open, open.</figcaption></figure>
+
+<h2>What is here</h2>
+<div class="cards">
+<a href="ideas/concepts.html"><b>The ideas</b><span>Three ways to lift a turtle out of a box (gears, side rods, a
+chest), their numbers, and why the gears won. The mirror, the carving, the colours.</span></a>
+<a href="build/BUILD_SHEET.html"><b>The build sheet</b><span>What to print and how, every step of putting it together
+with its sketches, the tests, and (part 7) what was found on the way, day by day.</span></a>
+<a href="log.html"><b>The log</b><span>The project's own record from 19 December on: each decision, each thing that did
+not fit, and what was changed for it.</span></a>
+<a href="parts/"><b>The parts</b><span>36 shapes as STL files, and 14 projects sliced for a Bambu H3C
+printer: enough to print the box again, or one piece of it.</span></a>
+<a href="program/"><b>The program</b><span>The box is not drawn by hand: 15 Python files draw it, work out its
+motion and check it. Every dimension is in <code>params.py</code>.</span></a>
+<a href="photos/"><b>Photos</b><span>The finished box, as shown above and whole.</span></a>
+</div>
+
+<h2>Who did what</h2>
+<table class="who">
+<tr><th>Mike</th><td>The idea and every choice along the way; the printing, the assembly and each test on the bench.</td></tr>
+<tr><th>Kim</th><td>The looks, with Mike: the plain carving, the words on the front, the colours.</td></tr>
+<tr><th>Claude</th><td>An AI, made by Anthropic: the sums and the program that draws the parts, written with Mike over
+six days.</td></tr>
+<tr><th>The turtle</th><td>&ldquo;Colorful Little Turtle&rdquo; (kleine Schildkr&ouml;te), a model published on MakerWorld by
+its designer, printed by Mike. Its file is its designer's and is not here.</td></tr>
+</table>
+<footer>The files as they stood at 649bdfc, 25 December 2026. To draw the parts again: Python 3.12, <code>pip install -r
+program/requirements.txt</code>, then the scripts in the order <code>program/CLAUDE.md</code> gives.</footer>
+
+</main></body></html>

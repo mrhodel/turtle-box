@@ -1,0 +1,470 @@
+{
+ "body_trial": {
+  "copies": 1,
+  "material": "BROWN",
+  "what": "the trial's stand-in for the box: upright",
+  "volume_cm3": 231.81,
+  "bed_mm": [
+   125.2,
+   150.0,
+   113.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "lid_trial": {
+  "copies": 1,
+  "material": "BROWN",
+  "what": "the trial's stand-in for the lid: an open frame, flat",
+  "volume_cm3": 67.62,
+  "bed_mm": [
+   125.2,
+   134.1,
+   9.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "floor": {
+  "copies": 1,
+  "material": "BLACK",
+  "what": "the rising floor: flat, its underside (the round recess) up",
+  "volume_cm3": 69.75,
+  "bed_mm": [
+   112.4,
+   122.8,
+   6.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "turntable": {
+  "copies": 1,
+  "material": "BLACK",
+  "what": "the disc the turtle stands on, top down, stem up",
+  "volume_cm3": 25.6,
+  "bed_mm": [
+   90.0,
+   90.0,
+   7.8
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "arm_rear": {
+  "copies": 1,
+  "material": "BLACK",
+  "what": "the right rear lift arm, flat: the sunk eye down, the ring up",
+  "volume_cm3": 3.89,
+  "bed_mm": [
+   82.0,
+   50.7,
+   4.6
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "arm_rear_L": {
+  "copies": 1,
+  "material": "BLACK",
+  "what": "the left side's",
+  "volume_cm3": 3.89,
+  "bed_mm": [
+   82.0,
+   50.7,
+   4.6
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "arm_front": {
+  "copies": 1,
+  "material": "BLACK",
+  "what": "the right front lift arm, on its shaft: a D bore in a tall hub, hub up",
+  "volume_cm3": 4.89,
+  "bed_mm": [
+   82.0,
+   50.7,
+   9.2
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "arm_front_L": {
+  "copies": 1,
+  "material": "BLACK",
+  "what": "the left side's",
+  "volume_cm3": 4.89,
+  "bed_mm": [
+   82.0,
+   50.7,
+   9.2
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "link": {
+  "copies": 2,
+  "material": "BLACK",
+  "what": "the coupling bars, one a side, between the two arms' lugs: pegs up",
+  "volume_cm3": 1.67,
+  "bed_mm": [
+   56.0,
+   12.0,
+   8.6
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "eye_strip": {
+  "copies": 1,
+  "material": "BLACK",
+  "what": "three eyes to try on the floor's pins: flat",
+  "volume_cm3": 1.32,
+  "bed_mm": [
+   36.0,
+   12.0,
+   4.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "pivot_pin": {
+  "copies": 2,
+  "material": "BLACK",
+  "what": "the rear arms' pivots: head down",
+  "volume_cm3": 0.3,
+  "bed_mm": [
+   10.9,
+   11.0,
+   8.6
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "shaft": {
+  "copies": 2,
+  "material": "BLACK",
+  "what": "the front arms' shafts: head down",
+  "volume_cm3": 0.81,
+  "bed_mm": [
+   11.0,
+   11.0,
+   24.1
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "spacer": {
+  "copies": 2,
+  "material": "BLACK",
+  "what": "on each shaft, between the wall and the crank",
+  "volume_cm3": 0.29,
+  "bed_mm": [
+   10.0,
+   10.0,
+   6.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "gear_pin": {
+  "copies": 8,
+  "material": "BLACK",
+  "what": "one a gear, through the wall from inside: flange down",
+  "volume_cm3": 0.28,
+  "bed_mm": [
+   9.0,
+   10.0,
+   9.9
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "sleeve": {
+  "copies": 8,
+  "material": "WHITE",
+  "what": "one a gear, over its pin from outside: head down",
+  "volume_cm3": 0.3,
+  "bed_mm": [
+   12.0,
+   12.0,
+   6.5
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "hinge_stud": {
+  "copies": 2,
+  "material": "BLACK",
+  "what": "the lid's hinge, through each quadrant and ear from outside: head down",
+  "volume_cm3": 0.51,
+  "bed_mm": [
+   12.0,
+   12.0,
+   11.7
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "hinge_nut": {
+  "copies": 2,
+  "material": "BROWN",
+  "what": "the hinge studs' nuts: they drop into the rail's ends",
+  "volume_cm3": 0.47,
+  "bed_mm": [
+   10.0,
+   11.0,
+   4.5
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "cap": {
+  "copies": 9,
+  "material": "WHITE",
+  "what": "under a screw's head: each pivot pin, shaft, crank pin and wheel pin, and the turntable's stem",
+  "volume_cm3": 0.08,
+  "bed_mm": [
+   10.0,
+   10.0,
+   1.2
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "idler_1": {
+  "copies": 2,
+  "material": "BLACK",
+  "what": "18 teeth",
+  "volume_cm3": 2.41,
+  "bed_mm": [
+   30.0,
+   29.7,
+   5.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "idler_2": {
+  "copies": 2,
+  "material": "BLACK",
+  "what": "26 teeth, five spokes",
+  "volume_cm3": 4.01,
+  "bed_mm": [
+   42.0,
+   41.8,
+   5.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "idler_3": {
+  "copies": 2,
+  "material": "BLACK",
+  "what": "16 teeth",
+  "volume_cm3": 1.82,
+  "bed_mm": [
+   27.0,
+   27.0,
+   5.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "crank_wheel": {
+  "copies": 1,
+  "material": "BLACK",
+  "what": "24 teeth, four spokes, its pin up: the right side's",
+  "volume_cm3": 3.91,
+  "bed_mm": [
+   39.0,
+   39.0,
+   14.6
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "crank_wheel_L": {
+  "copies": 1,
+  "material": "BLACK",
+  "what": "the left side's",
+  "volume_cm3": 3.91,
+  "bed_mm": [
+   39.0,
+   39.0,
+   14.6
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "quadrant": {
+  "copies": 1,
+  "material": "BLACK",
+  "what": "the lid's toothed quadrant and strap: the right side's",
+  "volume_cm3": 3.25,
+  "bed_mm": [
+   57.8,
+   29.0,
+   5.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "quadrant_L": {
+  "copies": 1,
+  "material": "BLACK",
+  "what": "the left side's",
+  "volume_cm3": 3.25,
+  "bed_mm": [
+   57.8,
+   29.0,
+   5.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "crank": {
+  "copies": 1,
+  "material": "BLACK",
+  "what": "on the shaft, its pin up: the right side's",
+  "volume_cm3": 0.8,
+  "bed_mm": [
+   22.6,
+   10.0,
+   9.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "crank_L": {
+  "copies": 1,
+  "material": "BLACK",
+  "what": "the left side's",
+  "volume_cm3": 0.8,
+  "bed_mm": [
+   22.6,
+   10.0,
+   9.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "rod": {
+  "copies": 2,
+  "material": "BLACK",
+  "what": "from the crank wheel's pin to the crank's",
+  "volume_cm3": 0.89,
+  "bed_mm": [
+   33.8,
+   9.0,
+   4.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "gauge": {
+  "copies": 1,
+  "material": "BROWN",
+  "what": "printed before the box and lid: screw holes, a carved line, a raised word, the flower",
+  "volume_cm3": 24.99,
+  "bed_mm": [
+   82.0,
+   30.6,
+   21.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "gauge_flower": {
+  "copies": 1,
+  "material": "GREEN",
+  "what": "the flower in the gauge's top: yellow and black, mixed",
+  "volume_cm3": 0.17,
+  "bed_mm": [
+   22.8,
+   21.8,
+   0.6
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "body": {
+  "copies": 1,
+  "material": "WOOD",
+  "what": "the box: upright",
+  "volume_cm3": 332.87,
+  "bed_mm": [
+   125.2,
+   150.6,
+   113.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "lid": {
+  "copies": 1,
+  "material": "WOOD",
+  "what": "the lid: top down, the mirror's pocket up",
+  "volume_cm3": 93.5,
+  "bed_mm": [
+   125.2,
+   134.1,
+   9.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "flower_1": {
+  "copies": 1,
+  "material": "GREEN",
+  "what": "the lid's flower, face up: the snuggest fit, one petal's flange cut",
+  "volume_cm3": 1.5,
+  "bed_mm": [
+   25.7,
+   23.8,
+   5.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "flower_2": {
+  "copies": 1,
+  "material": "GREEN",
+  "what": "the lid's flower, face up: the middle fit, two cut",
+  "volume_cm3": 1.47,
+  "bed_mm": [
+   25.4,
+   23.8,
+   5.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "flower_3": {
+  "copies": 1,
+  "material": "GREEN",
+  "what": "the lid's flower, face up: the easiest fit, three cut",
+  "volume_cm3": 1.44,
+  "bed_mm": [
+   25.4,
+   23.8,
+   5.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ },
+ "mirror_frame": {
+  "copies": 1,
+  "material": "WOOD",
+  "what": "holds the mirror in the lid: bosses up",
+  "volume_cm3": 7.98,
+  "bed_mm": [
+   105.7,
+   123.5,
+   5.0
+  ],
+  "solids": 1,
+  "on_bed": true
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "rods": {
+  "outside_mm": [
+   124.0,
+   142.0,
+   112.0
+  ],
+  "travel_mm": 87.0,
+  "sway_mm": 15.2,
+  "settle_mm": 0.0,
+  "arm_end_deg": 38.4,
+  "lid_open_deg": 98.0,
+  "lid_gap_mm": 5.0,
+  "lid_gap_at_deg": 0,
+  "wall_gap_mm": 6.3,
+  "hand_max_n": 1.56,
+  "hold_nm": -0.03,
+  "catch_n": 0.0,
+  "rise_at_half_lid_mm": 56.9,
+  "tip_mm": 49.8,
+  "seen_seated": 0.71,
+  "seen_standing": 0.8,
+  "transmission_min_deg": 65.8,
+  "rod_mm": 97.6,
+  "level_drop_mm": 52.6
+ },
+ "gears": {
+  "outside_mm": [
+   124.0,
+   150.0,
+   112.0
+  ],
+  "travel_mm": 86.6,
+  "sway_mm": 15.2,
+  "settle_mm": 0.36,
+  "arm_end_deg": 38.0,
+  "lid_open_deg": 96.0,
+  "lid_gap_mm": 5.0,
+  "lid_gap_at_deg": 0,
+  "wall_gap_mm": 6.2,
+  "hand_max_n": 1.62,
+  "hold_nm": -0.023,
+  "catch_n": 0.0,
+  "rise_at_half_lid_mm": 59.2,
+  "tip_mm": 62.1,
+  "seen_seated": 0.67,
+  "seen_standing": 0.63,
+  "transmission_min_deg": 67.3,
+  "rod_mm": 24.8,
+  "level_drop_mm": 1.2
+ },
+ "chest": {
+  "outside_mm": [
+   124.0,
+   133.3,
+   112.0
+  ],
+  "travel_mm": 45.0,
+  "sway_mm": 6.5,
+  "settle_mm": 0.0,
+  "arm_end_deg": 32.4,
+  "lid_open_deg": 100.0,
+  "lid_gap_mm": 5.0,
+  "lid_gap_at_deg": 0,
+  "wall_gap_mm": 6.3,
+  "hand_max_n": 1.78,
+  "hold_nm": -0.039,
+  "catch_n": 0.0,
+  "rise_at_half_lid_mm": 29.3,
+  "tip_mm": 33.5,
+  "seen_seated": 0.77,
+  "seen_standing": 0.79,
+  "transmission_min_deg": 38.3,
+  "rod_mm": 53.0,
+  "level_drop_mm": 21.2
+ }
+}
