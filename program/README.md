@@ -3,7 +3,31 @@
 A gift box for a printed turtle: open the lid and the floor lifts the turtle out, with a mirror in the lid showing
 its back. Wood PLA, with black gears and white caps, carved. Due 25 December 2026.
 
-## Status (2026-12-25): **given to Jean on 24 December** (Mike: "Santa delivered the gift yesterday"), built and working, with the thumb drive. The project is done; `export/drive/` is left as it was handed over. What follows is the record
+## Status (2026-12-25): **given to Jean on 24 December** (Mike: "Santa delivered the gift yesterday"), built and working, with the thumb drive. The project is done. The drive's pages are also on the web, for friends: https://mrhodel.github.io/turtle-box/ (public). What follows is the record
+
+**The pages on the web (Mike, 2026-12-25):** "How should I share the drive content with friends that doesn't involve
+unziping. Windows users, iPhone would be nice. Ideally I'd serve the page on my NAS." Not from the NAS: reaching it
+from outside means a port or a tunnel into the machine that holds the photo library. GitHub Pages instead, free
+from a public repository ("yes, go ahead").
+
+- **`drive.py` writes `export/web/` too**: the drive's folder made for a web server. The start page is
+  `index.html`; parts, program and photos (and the folders under them) each have a page listing their files, since
+  a server shows no folder; every page asks search engines to leave it out (a request, not a lock); the build sheet
+  gets a phone's width and a margin. Looked at 390 px wide; every link checked.
+- **It is a repository of its own**, public: `github.com/mrhodel/turtle-box`, served at
+  https://mrhodel.github.io/turtle-box/ . This repository stays private. `export/web/.git` is kept when the folder
+  is made again. Its commits carry the GitHub no-reply address, not his own (`git config` of that clone: `user.name
+  mrhodel`, `user.email 26873843+mrhodel@users.noreply.github.com`).
+- **To send a change** (his go each time: it is public): `.venv/bin/python drive.py`, then in `export/web`:
+  `git add -A`, `git commit`, `git push`. If the folder is lost: `git clone git@github.com:mrhodel/turtle-box.git
+  export/web`, set the two `git config` lines above in it, then `drive.py`.
+- **What is public, as checked**: first names only (Mike, Kim, Jean; Jean's is on the box in the photos and the
+  pictures); no surname, e-mail, street, home path, network address or printer's number in any page, source file,
+  STL or sliced project (the projects' designer fields are empty); the photos without camera data. The site's
+  address carries his GitHub user name, with whatever that account's own page shows: told. The log is
+  this file as it stands, mistakes included. The turtle's file is not there; its designer is named.
+- `drive.py` ran again for this, so `export/drive/` is no longer byte for byte what went onto Jean's drive: its log
+  has these later entries.
 
 **Built (Mike, 2026-12-24):** "The M3 x 16 was a red herring. Assembled and working nicely. Pictures attached. Note
 'We hope you enjoy this little guy as much as we did designing it', Mike, Kim, and SantaClaud." Then, with two

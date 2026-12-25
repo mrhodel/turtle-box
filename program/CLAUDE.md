@@ -22,7 +22,7 @@ holds the status and the decisions.
 | `print3mf.py` | sliced H3C projects `export/print/*_H3C.3mf` and `slices.json`, through the Bambu Studio flatpak (copied from Homebody's `mule_print.py`). A project of several filaments (`box_flower`, `box_gauge`) is put together as one object, then its settings are made those of a plate with that many filaments, then it is sliced (see its top: left alone, the command line fails). `MIXES`: a filament mixed on the printer from two others; `mix_order()` reads from the G-code what it lays on top |
 | `sketches.py` | the sheets' sketches, `export/sheet/*.png`: every part as it lies, groups drawn apart along their way in, numbered, the gauge with its features named, `rod_two_ways` (a side view: the rod's right place and its wrong one). `sketches.py gauge` draws one |
 | `sheet.py` | `export/sheet/BUILD_SHEET.md` and `.html`: the one build sheet, from printing to the turtle (Mike, 2026-12-24: one sheet, not a trial's and a box's); the `.html` is the copy Mike prints; `HAVE` says what he has printed, `RESULTS` takes his readings |
-| `drive.py` | `export/drive/` (not in git): the folder for the thumb drive that goes to Jean with the box: `START HERE.html`, the concepts page, the build sheet, the README as a page, STLs, projects, the program; `drive_note.txt` (Mike's words, the last line who it is from) and `photos/` (the pictures shown, without camera data; `photos/full/` what a click opens), neither in git |
+| `drive.py` | `export/web/` (the same folder as a web site, a public repository of its own: see the rule below) and `export/drive/` (not in git): the folder for the thumb drive that goes to Jean with the box: `START HERE.html`, the concepts page, the build sheet, the README as a page, STLs, projects, the program; `drive_note.txt` (Mike's words, the last line who it is from) and `photos/` (the pictures shown, without camera data; `photos/full/` what a click opens), neither in git |
 | `check.py` | hard checks on the sums; `box.py check` is the parts' own |
 
 Run with `.venv/bin/python` from the repo root (Python 3.12; `requirements.txt`). Never name a module after a
@@ -79,4 +79,8 @@ standard one.
   whether it lies across the part's way: the crank wheel's gear pin was left for after the lift, and the front arm
   covers its hole at every floor height that leaves it in reach (2026-12-24: the lift came out again). Every gear
   pin goes in before the lift (`box.ways_in`, `BEFORE_LIFT`). A sketch names every screw it shows, with its length.
+- **`export/web/` is public**: `github.com/mrhodel/turtle-box`, served at https://mrhodel.github.io/turtle-box/ for
+  Mike's friends (2026-12-25). Anyone can read what is pushed there, and it stays in that repository's history. No
+  surname, e-mail, street, path or address of his machines, printer's number or camera data goes in; its commits
+  carry the no-reply author (README). Pushing it is Mike's go, each time. This repository stays private.
 - No fiddly rigs: hold the lid by geometry, not by a tuned catch or rubber band.
